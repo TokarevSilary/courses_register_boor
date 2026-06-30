@@ -19,8 +19,8 @@ test("regex foreign", ()=>{
     expect(result).toBe("+860000000000");
 })
 
-test("regex negative", ()=>{
-    const nickname = "Jav_Scri23pt_";
+test("mistake in phone number", ()=>{
+    const nickname = "+86e 000 000 0000";
     const result = new Validator().validatePhone(nickname);
-    expect(result).toBe(false);
+    expect(result).toBe(null);
 })
