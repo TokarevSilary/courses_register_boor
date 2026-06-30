@@ -1,1 +1,1 @@
-https://github.com/TokarevSilary//courses_register/actions/workflows/ci.yml/badge.svg
+https://github.com/TokarevSilary//courses_register_boor/actions/workflows/ci.yml/badge.svg
